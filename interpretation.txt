@@ -1,0 +1,3 @@
+Interpretation
+R² = 95.85% → The model explains about 96% of the variation in car prices, which is excellent.
+MAE = 0.6494 → On average, predictions differ from actual prices by about 0.65 units (lakhs, depending on the dataset scale).
